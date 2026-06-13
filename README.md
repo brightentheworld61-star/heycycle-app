@@ -1,0 +1,1 @@
+Period tracking app for women. This app is built to tackle woman being able to own their bodies, find period products to combact period poverty and call for help when needed through built inn location tracking and emergency help features.
